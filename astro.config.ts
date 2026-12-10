@@ -38,13 +38,13 @@ export default defineConfig({
   // consumed through the `--font-inter` CSS variable in CustomStyles.astro.
   fonts: [
     {
-      provider: fontProviders.fontsource(),
-      name: 'Inter',
-      cssVariable: '--font-inter',
-      weights: ['100 900'],
-      styles: ['normal'],
-      subsets: ['latin'],
-      fallbacks: ['sans-serif'],
+    provider: fontProviders.fontsource(),
+    name: 'Manrope',
+    cssVariable: '--font-manrope',
+    weights: ['200 800'],
+    styles: ['normal'],
+    subsets: ['latin'],
+    fallbacks: ['sans-serif'],
     },
   ],
 

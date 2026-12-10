@@ -1,48 +1,74 @@
 ---
-// Font family is provided by Astro's native Fonts API (see `fonts` in
-// astro.config.ts and <Font /> in Layout.astro), exposed as `--font-inter`.
-// To switch typefaces, change the `fonts` entry and repoint `--aw-font-*` below.
+ // LJG Personal Brand Design System
 ---
 
 <style is:inline>
   :root {
-    --aw-font-sans: var(--font-inter);
-    --aw-font-serif: var(--font-inter);
-    --aw-font-heading: var(--font-inter);
+    /* Typography */
+   --aw-font-sans: var(--font-manrope);
+--aw-font-serif: var(--font-manrope);
+--aw-font-heading: var(--font-manrope);
 
-    --aw-color-primary: rgb(1 97 239);
-    --aw-color-secondary: rgb(1 84 207);
-    --aw-color-accent: rgb(109 40 217);
+    /* LJG Brand Colors */
+    --ljg-slate: #343f4e;
+    --ljg-dark: #19212b;
+    --ljg-gold: #c9a227;
+    --ljg-gold-light: #dfc16a;
+    --ljg-white: #ffffff;
+    --ljg-silver: #c9d0da;
 
-    --aw-color-text-heading: rgb(0 0 0);
-    --aw-color-text-default: rgb(16 16 16);
-    --aw-color-text-muted: rgb(16 16 16 / 66%);
-    --aw-color-bg-page: rgb(255 255 255);
+    /* Light Theme */
+    --aw-color-primary: #947318;
+    --aw-color-secondary: #343f4e;
+    --aw-color-accent: #947318;
 
-    --aw-color-bg-page-dark: rgb(8 9 10);
+    --aw-color-text-heading: var(--ljg-dark);
+    --aw-color-text-default: var(--ljg-slate);
+    --aw-color-text-muted: #64748b;
+
+    --aw-color-bg-page: #f8f9fa;
+    --aw-color-bg-page-dark: var(--ljg-dark);
 
     ::selection {
-      background-color: lavender;
+      background-color: var(--ljg-gold);
+      color: var(--ljg-dark);
     }
   }
 
   .dark {
-    --aw-font-sans: var(--font-inter);
-    --aw-font-serif: var(--font-inter);
-    --aw-font-heading: var(--font-inter);
+    /* Typography */
+--aw-font-sans: var(--font-manrope);
+--aw-font-serif: var(--font-manrope);
+--aw-font-heading: var(--font-manrope);
 
-    --aw-color-primary: rgb(1 97 239);
-    --aw-color-secondary: rgb(1 84 207);
-    --aw-color-accent: rgb(109 40 217);
+    /* Dark Theme */
+    --aw-color-primary: var(--ljg-gold);
+    --aw-color-secondary: var(--ljg-gold-light);
+    --aw-color-accent: var(--ljg-gold-light);
 
-    --aw-color-text-heading: rgb(247, 248, 248);
-    --aw-color-text-default: rgb(229 236 246);
-    --aw-color-text-muted: rgb(229 236 246 / 66%);
-    --aw-color-bg-page: rgb(8 9 10);
+    --aw-color-text-heading: var(--ljg-white);
+    --aw-color-text-default: var(--ljg-silver);
+    --aw-color-text-muted: #9ca9b8;
+
+    --aw-color-bg-page: var(--ljg-dark);
 
     ::selection {
-      background-color: black;
-      color: snow;
+      background-color: var(--ljg-gold);
+      color: var(--ljg-dark);
     }
+  }
+
+  /* Primary Buttons */
+  .dark .btn-primary {
+    background-color: var(--ljg-gold);
+    border-color: var(--ljg-gold);
+    color: var(--ljg-dark);
+    font-weight: 600;
+  }
+
+  .dark .btn-primary:hover {
+    background-color: var(--ljg-gold-light);
+    border-color: var(--ljg-gold-light);
+    color: var(--ljg-dark);
   }
 </style>
