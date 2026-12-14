@@ -4,13 +4,13 @@ import Hero from '~/components/widgets/Hero.astro';
 import Features from '~/components/widgets/Features.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import Stats from '~/components/widgets/Stats.astro';
+import CalBooking from '~/components/CalBooking.astro';
 
 const metadata = {
   title: 'Hire a Basketball Player in Chicago | Louis Green',
   ignoreTitleTemplate: true,
 };
 
-const calendlyUrl = import.meta.env.PUBLIC_CALENDLY_URL;
 const highlightsUrl = import.meta.env.PUBLIC_HIGHLIGHTS_URL;
 ---
 
@@ -248,50 +248,40 @@ const highlightsUrl = import.meta.env.PUBLIC_HIGHLIGHTS_URL;
 
   <!-- BOOKING -->
 
-  <section
-    id="booking"
-    class="scroll-mt-24 mx-auto max-w-6xl px-6 py-20"
-  >
-    <div class="rounded-2xl bg-[var(--ljg-slate)]
-      px-6 py-16 text-center md:px-16">
+ 
+<!-- BOOKING -->
 
-      <p class="mb-4 text-sm font-semibold uppercase
-        tracking-widest text-primary">
-        Availability & Booking
-      </p>
+<section
+  id="booking"
+  class="scroll-mt-24 mx-auto max-w-6xl px-6 py-20"
+>
+  <div class="rounded-2xl bg-(--ljg-slate) px-6 py-16 text-center md:px-16">
 
-      <h2 class="mb-6 text-4xl font-bold text-heading
-        md:text-5xl">
-        Let's talk basketball.
-      </h2>
+    <p class="mb-4 text-sm font-semibold uppercase tracking-widest text-primary">
+      Availability & Booking
+    </p>
 
-      <p class="mx-auto mb-8 max-w-2xl text-lg text-default">
-        Schedule a free 15-minute conversation to discuss
-        your team, upcoming games, availability and pricing.
-      </p>
+    <h2 class="mb-6 text-4xl font-bold text-heading md:text-5xl">
+      Let's talk basketball.
+    </h2>
 
-      {
-        calendlyUrl ? (
-          <a
-            href={calendlyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-primary"
-          >
-            Schedule a Free Consultation
-          </a>
-        ) : (
-          <p class="text-muted">
-            Online booking will be available soon.
-          </p>
-        )
-      }
+    <p class="mx-auto mb-8 max-w-2xl text-lg text-default">
+      Schedule a free 15-minute conversation to discuss
+      your team, upcoming games, availability and pricing.
+    </p>
 
-      <p class="mt-6 text-sm text-muted">
-        15 minutes. No obligation.
-      </p>
+    <button
+      type="button"
+      class="btn-primary"
+      data-cal-link="louisjgreen/team-consultation"
+      data-cal-namespace="team-consultation"
+      data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true","theme":"dark"}'
+    >
+      Book a Free Consultation
+    </button>
 
-    </div>
-  </section>
+  </div>
+</section>
 
+<CalBooking />
 </Layout>
